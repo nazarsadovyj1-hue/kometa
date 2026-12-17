@@ -1,0 +1,390 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		418C9E3D123E0DD10E5B5F7F /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E900B2DC811C9FBC7E25F3B /* Config.swift */; };
+		6EE2AADD394413E61E9AE679 /* MessageFormatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E5F6E7B6C25DF1111868FE9 /* MessageFormatting.swift */; };
+		9AF1BBE2137512987B661D82 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 386F5018AC09D247BE2DA2F8 /* RootView.swift */; };
+		9F89757AD37832C9BD1FAC20 /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 256E39E7EC3FD29AB92C4742 /* AuthView.swift */; };
+		AE010736F80544CADFA1CCCD /* TelegramClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBCFF125FD93211C5C9065F5 /* TelegramClient.swift */; };
+		C0FFDEF1FD6BA713DCF1D77A /* ChatListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DC76C8F038AB22A47D12D2 /* ChatListView.swift */; };
+		CAD27CB8DA26646B43FE4D0E /* TDLibKit in Frameworks */ = {isa = PBXBuildFile; productRef = 6346FC7F73B20B1416BA60ED /* TDLibKit */; };
+		E7898C7517C652DDF6CCFD75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 690FC2098B5E98A0173A0BF6 /* Assets.xcassets */; };
+		EB3E6A1E0EC81A417B1A7CF8 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB8D39A65736DB16B663C38B /* ChatView.swift */; };
+		F3701E06B291C027B2A42DAE /* KometaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1E65CEE9F1F30856F1400A9 /* KometaApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		256E39E7EC3FD29AB92C4742 /* AuthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		386F5018AC09D247BE2DA2F8 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3E900B2DC811C9FBC7E25F3B /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		5E5F6E7B6C25DF1111868FE9 /* MessageFormatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageFormatting.swift; sourceTree = "<group>"; };
+		690FC2098B5E98A0173A0BF6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC7F9F98CF460D4D439F7DC9 /* Kometa.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Kometa.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1E65CEE9F1F30856F1400A9 /* KometaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KometaApp.swift; sourceTree = "<group>"; };
+		DBCFF125FD93211C5C9065F5 /* TelegramClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TelegramClient.swift; sourceTree = "<group>"; };
+		F7DC76C8F038AB22A47D12D2 /* ChatListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatListView.swift; sourceTree = "<group>"; };
+		FB8D39A65736DB16B663C38B /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5D4660CE630194A59E60B772 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CAD27CB8DA26646B43FE4D0E /* TDLibKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		326730D87E0C30B97BA7064F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				256E39E7EC3FD29AB92C4742 /* AuthView.swift */,
+				F7DC76C8F038AB22A47D12D2 /* ChatListView.swift */,
+				FB8D39A65736DB16B663C38B /* ChatView.swift */,
+				386F5018AC09D247BE2DA2F8 /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6B9821EAD9B8D0AD457B785F = {
+			isa = PBXGroup;
+			children = (
+				96745F7F2E7197E54B3C6346 /* Kometa */,
+				F72F9B5EA968507F20149A2C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96745F7F2E7197E54B3C6346 /* Kometa */ = {
+			isa = PBXGroup;
+			children = (
+				690FC2098B5E98A0173A0BF6 /* Assets.xcassets */,
+				3E900B2DC811C9FBC7E25F3B /* Config.swift */,
+				D1E65CEE9F1F30856F1400A9 /* KometaApp.swift */,
+				5E5F6E7B6C25DF1111868FE9 /* MessageFormatting.swift */,
+				DBCFF125FD93211C5C9065F5 /* TelegramClient.swift */,
+				326730D87E0C30B97BA7064F /* Views */,
+			);
+			path = Kometa;
+			sourceTree = "<group>";
+		};
+		F72F9B5EA968507F20149A2C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC7F9F98CF460D4D439F7DC9 /* Kometa.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		72B19A84A0AEF3159E4C90C3 /* Kometa */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D79FE4228AAC94774498BA11 /* Build configuration list for PBXNativeTarget "Kometa" */;
+			buildPhases = (
+				63354D44387FDE477D99D957 /* Sources */,
+				8E72952A00020D242630C0E4 /* Resources */,
+				5D4660CE630194A59E60B772 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kometa;
+			packageProductDependencies = (
+				6346FC7F73B20B1416BA60ED /* TDLibKit */,
+			);
+			productName = Kometa;
+			productReference = BC7F9F98CF460D4D439F7DC9 /* Kometa.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F4A7BD4021F3C4B7A7CA1330 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					72B19A84A0AEF3159E4C90C3 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C83547901F83DBA5666CAD6B /* Build configuration list for PBXProject "Kometa" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6B9821EAD9B8D0AD457B785F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				82F2EF52A41C0F0DA80CC197 /* XCRemoteSwiftPackageReference "TDLibKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F72F9B5EA968507F20149A2C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72B19A84A0AEF3159E4C90C3 /* Kometa */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8E72952A00020D242630C0E4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E7898C7517C652DDF6CCFD75 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		63354D44387FDE477D99D957 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F89757AD37832C9BD1FAC20 /* AuthView.swift in Sources */,
+				C0FFDEF1FD6BA713DCF1D77A /* ChatListView.swift in Sources */,
+				EB3E6A1E0EC81A417B1A7CF8 /* ChatView.swift in Sources */,
+				418C9E3D123E0DD10E5B5F7F /* Config.swift in Sources */,
+				F3701E06B291C027B2A42DAE /* KometaApp.swift in Sources */,
+				6EE2AADD394413E61E9AE679 /* MessageFormatting.swift in Sources */,
+				9AF1BBE2137512987B661D82 /* RootView.swift in Sources */,
+				AE010736F80544CADFA1CCCD /* TelegramClient.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		04B5A802EA3637DF3301932B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5C4CE9520046BF7DAF98566E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Kometa;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kometa.client;
+				PRODUCT_NAME = Kometa;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D1E5360F27AB5BAAF357209C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F964BCCC69D13F28DC1B15A9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Kometa;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kometa.client;
+				PRODUCT_NAME = Kometa;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C83547901F83DBA5666CAD6B /* Build configuration list for PBXProject "Kometa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04B5A802EA3637DF3301932B /* Debug */,
+				D1E5360F27AB5BAAF357209C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D79FE4228AAC94774498BA11 /* Build configuration list for PBXNativeTarget "Kometa" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F964BCCC69D13F28DC1B15A9 /* Debug */,
+				5C4CE9520046BF7DAF98566E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		82F2EF52A41C0F0DA80CC197 /* XCRemoteSwiftPackageReference "TDLibKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swiftgram/TDLibKit";
+			requirement = {
+				kind = exactVersion;
+				version = "1.5.2-tdlib-1.8.71-96f502d3";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6346FC7F73B20B1416BA60ED /* TDLibKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 82F2EF52A41C0F0DA80CC197 /* XCRemoteSwiftPackageReference "TDLibKit" */;
+			productName = TDLibKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F4A7BD4021F3C4B7A7CA1330 /* Project object */;
+}
